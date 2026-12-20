@@ -1,0 +1,18 @@
+name: quantumready
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: security
+  tags:
+    - security
+    - cryptography
+    - post-quantum
+    - remote
+about:
+  title: QuantumReady
+  description: Cryptographic discovery and post-quantum readiness evidence for repositories, snippets and TLS endpoints.
+  icon: https://getquantumready.app/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://getquantumready.app/mcp
